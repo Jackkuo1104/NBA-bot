@@ -76,13 +76,12 @@
       "periods": 4
     },
     "401910050": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     }
   },
   "days_done": [
-    "2026-11-17",
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
@@ -91,7 +90,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
   "tx": [
     "2026-10-16|2|Re-signed G Payton Pritchard to a veteran extension.",
@@ -513,7 +513,8 @@
     "50533303",
     "50542985",
     "50564924",
-    "50595534"
+    "50595534",
+    "50629103"
   ],
   "honors": [
     "2027:players of the week:October 20–25",
