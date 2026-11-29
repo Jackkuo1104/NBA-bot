@@ -27,7 +27,7 @@
     },
     "401910054": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910051": {
@@ -525,7 +525,7 @@
   "honors_checked": 1795987852.0988615,
   "draft": {
     "year": 2027,
-    "checked": 1795985919.3642073
+    "checked": 1795989646.7768025
   },
   "health": {},
   "season": {
