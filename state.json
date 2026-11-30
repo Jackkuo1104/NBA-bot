@@ -57,7 +57,7 @@
     },
     "401910057": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910058": {
@@ -513,7 +513,8 @@
     "50542985",
     "50564924",
     "50595534",
-    "50629103"
+    "50629103",
+    "50640024"
   ],
   "honors": [
     "2027:players of the week:October 20–25",
@@ -578,6 +579,7 @@
     "sign|mason plumlee": 1794447327.0490806,
     "trade|dejounte murray": 1794599726.4038653,
     "sign|gabe vincent": 1795381526.3260942,
-    "sign|kevin porter jr": 1795632336.2742288
+    "sign|kevin porter jr": 1795632336.2742288,
+    "sign|cam thomas": 1796000449.8150003
   }
 }
