@@ -76,9 +76,9 @@
       "periods": 3
     },
     "401910066": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910067": {
       "state": "in",
@@ -550,7 +550,7 @@
     "2027:players of the week:November 16–22",
     "2027:players of the week:November 23–29"
   ],
-  "honors_checked": 1796092842.216136,
+  "honors_checked": 1796094932.3943388,
   "draft": {
     "year": 2027,
     "checked": 1796092239.9168432
