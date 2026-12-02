@@ -66,8 +66,8 @@
       "periods": 2
     },
     "401910075": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     },
     "401910074": {
@@ -512,7 +512,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1796179239.939081,
+  "awards_checked": 1796181340.719762,
   "shams": [
     "50176173",
     "50239169",
@@ -548,7 +548,7 @@
     "2027:players of the week:November 16–22",
     "2027:players of the week:November 23–29"
   ],
-  "honors_checked": 1796179240.594821,
+  "honors_checked": 1796181341.3302515,
   "draft": {
     "year": 2027,
     "checked": 1796178925.316771
