@@ -536,7 +536,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1796234452.2933714,
+  "awards_checked": 1796236541.9528985,
   "shams": [
     "50176173",
     "50239169",
@@ -572,9 +572,11 @@
     "2027:players of the week:November 16–22",
     "2027:players of the week:November 23–29",
     "2027:players of the month:October/November",
-    "2027:rookies of the month:October/November"
+    "2027:rookies of the month:October/November",
+    "2027:defensive players of the month:October/November",
+    "2027:coaches of the month:October/November"
   ],
-  "honors_checked": 1796234453.6303413,
+  "honors_checked": 1796236543.382093,
   "draft": {
     "year": 2027,
     "checked": 1796235333.3300407
@@ -613,7 +615,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796236251.6762135
+      "t": 1796236541.8580346
     }
   },
   "allstar": [
