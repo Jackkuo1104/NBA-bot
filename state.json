@@ -57,12 +57,12 @@
     },
     "401910072": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910073": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910075": {
@@ -456,7 +456,8 @@
     "50655112",
     "50657850",
     "50659018",
-    "50659339"
+    "50659339",
+    "50659668"
   ],
   "awards": [
     "2026:33:4278073:25",
