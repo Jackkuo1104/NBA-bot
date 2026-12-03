@@ -57,7 +57,7 @@
     },
     "401910079": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910080": {
@@ -87,8 +87,8 @@
     },
     "401910083": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "status": "STATUS_END_PERIOD",
+      "periods": 1
     },
     "401910084": {
       "state": "pre",
@@ -623,7 +623,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796265053.8680136
+      "t": 1796265338.8360333
     }
   },
   "allstar": [
