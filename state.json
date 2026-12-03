@@ -91,8 +91,8 @@
       "periods": 2
     },
     "401910084": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     }
   },
@@ -623,7 +623,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796269233.2716157
+      "t": 1796269537.720345
     }
   },
   "allstar": [
