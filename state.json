@@ -46,9 +46,9 @@
       "periods": 3
     },
     "401910077": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910078": {
       "state": "in",
@@ -57,12 +57,12 @@
     },
     "401910079": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401910080": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910081": {
@@ -544,7 +544,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1796262342.2818384,
+  "awards_checked": 1796264438.3426783,
   "shams": [
     "50176173",
     "50239169",
@@ -623,7 +623,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796264137.2195253
+      "t": 1796264438.2588758
     }
   },
   "allstar": [
