@@ -52,7 +52,7 @@
     },
     "401910084": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910086": {
@@ -600,7 +600,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796275235.41864
+      "t": 1796275527.3006787
     }
   },
   "allstar": [
