@@ -92,8 +92,8 @@
     },
     "401910084": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     }
   },
   "days_done": [
@@ -587,7 +587,7 @@
   "honors_checked": 1796271042.2781668,
   "draft": {
     "year": 2027,
-    "checked": 1796268931.4159646
+    "checked": 1796272828.8005376
   },
   "health": {},
   "season": {
@@ -623,7 +623,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796272526.2411325
+      "t": 1796272828.7987344
     }
   },
   "allstar": [
