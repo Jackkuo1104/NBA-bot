@@ -56,9 +56,9 @@
       "periods": 4
     },
     "401910079": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910080": {
       "state": "post",
@@ -81,9 +81,9 @@
       "periods": 4
     },
     "401910088": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910083": {
       "state": "in",
@@ -623,7 +623,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796268930.1455784
+      "t": 1796269233.2716157
     }
   },
   "allstar": [
