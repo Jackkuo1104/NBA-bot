@@ -52,7 +52,7 @@
     },
     "401910078": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910079": {
@@ -584,10 +584,10 @@
     "2027:defensive players of the month:October/November",
     "2027:coaches of the month:October/November"
   ],
-  "honors_checked": 1796263248.6302695,
+  "honors_checked": 1796265055.0367754,
   "draft": {
     "year": 2027,
-    "checked": 1796261143.1770618
+    "checked": 1796265055.0368016
   },
   "health": {},
   "season": {
@@ -623,7 +623,7 @@
       "terms": [
         "跳出條款"
       ],
-      "t": 1796264734.120597
+      "t": 1796265053.8680136
     }
   },
   "allstar": [
