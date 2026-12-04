@@ -62,8 +62,8 @@
     },
     "401910087": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910089": {
       "state": "pre",
@@ -568,7 +568,7 @@
     "2027:defensive players of the month:October/November",
     "2027:coaches of the month:October/November"
   ],
-  "honors_checked": 1796350831.9887767,
+  "honors_checked": 1796352928.2616494,
   "draft": {
     "year": 2027,
     "checked": 1796352037.9268343
