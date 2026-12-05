@@ -21,8 +21,8 @@
       "periods": 4
     },
     "401909451": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     }
   },
@@ -533,7 +533,7 @@
   "honors_checked": 1796438741.0530179,
   "draft": {
     "year": 2027,
-    "checked": 1796435166.6673388
+    "checked": 1796439031.8252537
   },
   "health": {},
   "season": {
@@ -587,7 +587,7 @@
     "2026:Slam Dunk Contest"
   ],
   "allstar_checked": 1793093097.1917815,
-  "live_games": 0,
+  "live_games": 1,
   "shams_tx": {
     "trade|nique clifford": 1794163829.5039964,
     "sign|mason plumlee": 1794447327.0490806,
