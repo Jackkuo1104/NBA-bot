@@ -1,20 +1,5 @@
 {
   "games": {
-    "401910086": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
-    "401910087": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
-    "401910089": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
     "401909450": {
       "state": "post",
       "status": "STATUS_FINAL",
@@ -24,6 +9,16 @@
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
       "periods": 3
+    },
+    "401909452": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401909453": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
     }
   },
   "days_done": [
@@ -531,7 +526,7 @@
     "2027:defensive players of the month:October/November",
     "2027:coaches of the month:October/November"
   ],
-  "honors_checked": 1796444739.3183806,
+  "honors_checked": 1796446859.1642714,
   "draft": {
     "year": 2027,
     "checked": 1796446263.1329854
