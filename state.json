@@ -16,9 +16,9 @@
       "periods": 4
     },
     "401909450": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401909451": {
       "state": "pre",
@@ -488,7 +488,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1796436336.0158758,
+  "awards_checked": 1796438137.6462424,
   "shams": [
     "50176173",
     "50239169",
@@ -587,7 +587,7 @@
     "2026:Slam Dunk Contest"
   ],
   "allstar_checked": 1793093097.1917815,
-  "live_games": 1,
+  "live_games": 0,
   "shams_tx": {
     "trade|nique clifford": 1794163829.5039964,
     "sign|mason plumlee": 1794447327.0490806,
