@@ -28,7 +28,7 @@
     "401937099": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401937100": {
       "state": "pre",
@@ -513,7 +513,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1796598643.1529512,
+  "awards_checked": 1796600743.2880256,
   "shams": [
     "50176173",
     "50239169",
@@ -556,10 +556,10 @@
     "2027:defensive players of the month:October/November",
     "2027:coaches of the month:October/November"
   ],
-  "honors_checked": 1796598644.227314,
+  "honors_checked": 1796600744.50505,
   "draft": {
     "year": 2027,
-    "checked": 1796596840.1973717
+    "checked": 1796600744.5050774
   },
   "health": {},
   "season": {
