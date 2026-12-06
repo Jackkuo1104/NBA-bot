@@ -12,8 +12,8 @@
     },
     "401909452": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401909453": {
       "state": "pre",
@@ -534,12 +534,7 @@
     "year": 2027,
     "checked": 1796518556.6564672
   },
-  "health": {
-    "中文翻譯": {
-      "since": 1796519435.9604256,
-      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
-    }
-  },
+  "health": {},
   "season": {
     "v": 3,
     "post_days": [],
