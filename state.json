@@ -11,9 +11,9 @@
       "periods": 4
     },
     "401909452": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401909453": {
       "state": "pre",
@@ -586,7 +586,7 @@
     "2026:Slam Dunk Contest"
   ],
   "allstar_checked": 1793093097.1917815,
-  "live_games": 1,
+  "live_games": 0,
   "shams_tx": {
     "trade|nique clifford": 1794163829.5039964,
     "sign|mason plumlee": 1794447327.0490806,
