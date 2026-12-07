@@ -1,15 +1,5 @@
 {
   "games": {
-    "401909452": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
-    "401909453": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
     "401937096": {
       "state": "post",
       "status": "STATUS_FINAL",
@@ -44,6 +34,26 @@
       "state": "post",
       "status": "STATUS_FINAL",
       "periods": 4
+    },
+    "401937103": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401937104": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401937105": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401937106": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
     }
   },
   "days_done": [
@@ -561,7 +571,7 @@
   "honors_checked": 1796618439.0306675,
   "draft": {
     "year": 2027,
-    "checked": 1796616053.3207693
+    "checked": 1796619655.715362
   },
   "health": {},
   "season": {
