@@ -572,12 +572,13 @@
     "2027:players of the month:October/November",
     "2027:rookies of the month:October/November",
     "2027:defensive players of the month:October/November",
-    "2027:coaches of the month:October/November"
+    "2027:coaches of the month:October/November",
+    "2027:players of the week:November 30 – December 6"
   ],
-  "honors_checked": 1796697050.4564984,
+  "honors_checked": 1796698861.300949,
   "draft": {
     "year": 2027,
-    "checked": 1796694938.7821531
+    "checked": 1796698861.3018498
   },
   "health": {},
   "season": {
