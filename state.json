@@ -43,7 +43,7 @@
     "401937104": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401937105": {
       "state": "in",
@@ -51,8 +51,8 @@
       "periods": 0
     },
     "401937106": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     }
   },
