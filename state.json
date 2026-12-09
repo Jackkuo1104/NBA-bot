@@ -27,8 +27,8 @@
     },
     "401937080": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     }
   },
   "days_done": [
@@ -568,7 +568,12 @@
     "year": 2027,
     "checked": 1796789491.1684787
   },
-  "health": {},
+  "health": {
+    "中文翻譯": {
+      "since": 1796791658.4239438,
+      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
+    }
+  },
   "season": {
     "v": 3,
     "post_days": [],
