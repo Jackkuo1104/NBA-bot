@@ -27,7 +27,7 @@
     },
     "401937080": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     }
   },
