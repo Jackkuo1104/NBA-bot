@@ -21,9 +21,9 @@
       "periods": 4
     },
     "401937079": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401937080": {
       "state": "pre",
@@ -565,7 +565,12 @@
     "year": 2027,
     "checked": 1796782265.7864368
   },
-  "health": {},
+  "health": {
+    "中文翻譯": {
+      "since": 1796783446.5980906,
+      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
+    }
+  },
   "season": {
     "v": 3,
     "post_days": [],
@@ -617,7 +622,7 @@
     "2026:Slam Dunk Contest"
   ],
   "allstar_checked": 1793093097.1917815,
-  "live_games": 1,
+  "live_games": 0,
   "shams_tx": {
     "sign|mason plumlee": 1794447327.0490806,
     "trade|dejounte murray": 1796274326.4667873,
