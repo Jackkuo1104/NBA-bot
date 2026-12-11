@@ -1,9 +1,9 @@
 {
   "games": {
     "401937107": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401937108": {
       "state": "post",
@@ -43,7 +43,7 @@
     "401937113": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401937114": {
       "state": "pre",
