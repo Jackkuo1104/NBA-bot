@@ -22,8 +22,8 @@
     },
     "401937110": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401937111": {
       "state": "in",
@@ -38,7 +38,7 @@
     "401938765": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401937113": {
       "state": "pre",
