@@ -57,7 +57,7 @@
     },
     "401937116": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401937117": {
@@ -564,7 +564,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1796961331.841426,
+  "awards_checked": 1796963135.1109526,
   "shams": [
     "50176173",
     "50239169",
@@ -616,7 +616,7 @@
   "honors_checked": 1796961943.877991,
   "draft": {
     "year": 2027,
-    "checked": 1796959241.91795
+    "checked": 1796963135.1109784
   },
   "health": {},
   "season": {
