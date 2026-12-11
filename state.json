@@ -1,8 +1,8 @@
 {
   "games": {
     "401937107": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     },
     "401937108": {
@@ -16,8 +16,8 @@
       "periods": 0
     },
     "401938680": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     },
     "401937110": {
@@ -614,7 +614,7 @@
   "honors_checked": 1796946331.4533272,
   "draft": {
     "year": 2027,
-    "checked": 1796944235.794522
+    "checked": 1796947847.9216166
   },
   "health": {},
   "season": {
