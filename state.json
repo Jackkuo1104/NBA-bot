@@ -47,7 +47,7 @@
     },
     "401937114": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401937115": {
@@ -58,12 +58,17 @@
     "401937116": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "periods": 3
     },
     "401937117": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
+    },
+    "401909456": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
     }
   },
   "days_done": [
@@ -508,7 +513,8 @@
     "50744538",
     "50744588",
     "50747544",
-    "50747556"
+    "50747556",
+    "50748890"
   ],
   "awards": [
     "2026:33:4278073:25",
@@ -598,7 +604,8 @@
     "50721156",
     "50700327",
     "50741467",
-    "50742624"
+    "50742624",
+    "50748959"
   ],
   "honors": [
     "2027:players of the week:October 20–25",
@@ -678,6 +685,10 @@
     "sign|kevin porter jr": 1795632336.2742288,
     "sign|cam thomas": 1796000449.8150003,
     "trade|jalen green": 1796274326.4667873,
-    "trade|anthony davis": 1796731543.0167978
+    "trade|anthony davis": 1796731543.0167978,
+    "trade|michael porter jr": 1796965253.9948254,
+    "trade|terance mann": 1796965253.9948254,
+    "trade|trey murphy iii": 1796965253.9948254,
+    "trade|jordan poole": 1796965253.9948254
   }
 }
