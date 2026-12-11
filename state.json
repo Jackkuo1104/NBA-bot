@@ -2,8 +2,8 @@
   "games": {
     "401937107": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401937108": {
       "state": "in",
