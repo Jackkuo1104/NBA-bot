@@ -66,9 +66,9 @@
       "periods": 4
     },
     "401909456": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     }
   },
   "days_done": [
@@ -685,7 +685,7 @@
     "2026:Slam Dunk Contest"
   ],
   "allstar_checked": 1793093097.1917815,
-  "live_games": 1,
+  "live_games": 0,
   "shams_tx": {
     "trade|dejounte murray": 1796274326.4667873,
     "sign|gabe vincent": 1795381526.3260942,
