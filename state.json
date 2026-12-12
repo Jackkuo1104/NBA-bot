@@ -67,8 +67,8 @@
     },
     "401909456": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     }
   },
   "days_done": [
@@ -519,7 +519,8 @@
     "50749194",
     "50749985",
     "50754158",
-    "50755458"
+    "50755458",
+    "50756601"
   ],
   "awards": [
     "2026:33:4278073:25",
@@ -575,7 +576,7 @@
     "2026:297:4278073:25",
     "2026:217:5104157:24"
   ],
-  "awards_checked": 1797039928.3369997,
+  "awards_checked": 1797041730.7516596,
   "shams": [
     "50176173",
     "50239169",
@@ -626,17 +627,12 @@
     "2027:coaches of the month:October/November",
     "2027:players of the week:November 30 – December 6"
   ],
-  "honors_checked": 1797039929.380811,
+  "honors_checked": 1797041731.863977,
   "draft": {
     "year": 2027,
     "checked": 1797039076.0674703
   },
-  "health": {
-    "中文翻譯": {
-      "since": 1797039723.3053846,
-      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
-    }
-  },
+  "health": {},
   "season": {
     "v": 3,
     "post_days": [],
