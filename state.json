@@ -66,8 +66,8 @@
       "periods": 4
     },
     "401909456": {
-      "state": "pre",
-      "status": "STATUS_SCHEDULED",
+      "state": "in",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 0
     }
   },
@@ -683,7 +683,7 @@
     "2026:Slam Dunk Contest"
   ],
   "allstar_checked": 1793093097.1917815,
-  "live_games": 0,
+  "live_games": 1,
   "shams_tx": {
     "sign|mason plumlee": 1794447327.0490806,
     "trade|dejounte murray": 1796274326.4667873,
