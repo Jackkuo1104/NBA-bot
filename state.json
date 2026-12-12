@@ -67,7 +67,7 @@
     },
     "401909456": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     }
   },
@@ -631,7 +631,12 @@
     "year": 2027,
     "checked": 1797039076.0674703
   },
-  "health": {},
+  "health": {
+    "中文翻譯": {
+      "since": 1797039723.3053846,
+      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
+    }
+  },
   "season": {
     "v": 3,
     "post_days": [],
@@ -685,7 +690,6 @@
   "allstar_checked": 1793093097.1917815,
   "live_games": 1,
   "shams_tx": {
-    "sign|mason plumlee": 1794447327.0490806,
     "trade|dejounte murray": 1796274326.4667873,
     "sign|gabe vincent": 1795381526.3260942,
     "sign|kevin porter jr": 1795632336.2742288,
