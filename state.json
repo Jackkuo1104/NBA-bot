@@ -1,10 +1,5 @@
 {
   "games": {
-    "401909456": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
     "401910090": {
       "state": "post",
       "status": "STATUS_FINAL",
@@ -36,14 +31,44 @@
       "periods": 4
     },
     "401910096": {
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
+    },
+    "401910097": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
-    "401910097": {
-      "state": "in",
-      "status": "STATUS_END_PERIOD",
-      "periods": 3
+    "401910098": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401910099": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401910100": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401910101": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401910102": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
+    },
+    "401910103": {
+      "state": "pre",
+      "status": "STATUS_SCHEDULED",
+      "periods": 0
     }
   },
   "days_done": [
