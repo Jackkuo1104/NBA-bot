@@ -12,8 +12,8 @@
     },
     "401910091": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910092": {
       "state": "in",
@@ -22,7 +22,7 @@
     },
     "401910093": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     },
     "401910094": {
