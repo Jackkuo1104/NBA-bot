@@ -51,9 +51,9 @@
       "periods": 4
     },
     "401910100": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910101": {
       "state": "in",
@@ -649,7 +649,7 @@
   "honors_checked": 1797207332.6012933,
   "draft": {
     "year": 2027,
-    "checked": 1797204644.977889
+    "checked": 1797208535.098492
   },
   "health": {},
   "season": {
