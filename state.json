@@ -66,9 +66,9 @@
       "periods": 4
     },
     "401910111": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910112": {
       "state": "in",
@@ -82,8 +82,8 @@
     },
     "401910114": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     }
   },
   "days_done": [
@@ -669,10 +669,10 @@
     "2027:coaches of the month:October/November",
     "2027:players of the week:November 30 – December 6"
   ],
-  "honors_checked": 1797305732.7591028,
+  "honors_checked": 1797307534.472602,
   "draft": {
     "year": 2027,
-    "checked": 1797303932.8394804
+    "checked": 1797307534.4726262
   },
   "health": {},
   "season": {
