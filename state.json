@@ -52,18 +52,18 @@
     },
     "401910108": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "status": "STATUS_END_PERIOD",
+      "periods": 1
     },
     "401910109": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     },
     "401910110": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401910111": {
       "state": "pre",
@@ -552,7 +552,8 @@
     "50777507",
     "50778264",
     "50783027",
-    "50784061"
+    "50784061",
+    "50784841"
   ],
   "awards": [
     "2026:33:4278073:25",
