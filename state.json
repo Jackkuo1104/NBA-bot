@@ -681,24 +681,7 @@
     "year": 2027,
     "checked": 1797406524.6574705
   },
-  "health": {
-    "比分": {
-      "since": 1797407731.5381324,
-      "error": "ClientResponseError：403, message='Forbidden', url='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215'"
-    },
-    "異動": {
-      "since": 1797407731.5547953,
-      "error": "ClientResponseError：403, message='Forbidden', url='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/transactions?limit=100'"
-    },
-    "新聞": {
-      "since": 1797407731.5735693,
-      "error": "ClientResponseError：403, message='Forbidden', url='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50'"
-    },
-    "Shams 新聞": {
-      "since": 1797407731.5895853,
-      "error": "ClientResponseError：403, message='Forbidden', url='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50'"
-    }
-  },
+  "health": {},
   "season": {
     "v": 3,
     "post_days": [],
