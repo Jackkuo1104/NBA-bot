@@ -16,9 +16,9 @@
       "periods": 4
     },
     "401910133": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910135": {
       "state": "in",
@@ -37,8 +37,8 @@
     },
     "401910137": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910138": {
       "state": "in",
@@ -47,7 +47,7 @@
     },
     "401910134": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910140": {
@@ -67,7 +67,7 @@
     },
     "401910143": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910144": {
