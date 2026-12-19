@@ -57,7 +57,7 @@
     },
     "401910141": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910142": {
@@ -67,8 +67,8 @@
     },
     "401910143": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910144": {
       "state": "in",
@@ -644,7 +644,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1797646832.5001388,
+  "awards_checked": 1797648637.1233792,
   "shams": [
     "50176173",
     "50239169",
@@ -703,7 +703,7 @@
     "2027:coaches of the month:October/November",
     "2027:players of the week:November 30 – December 6"
   ],
-  "honors_checked": 1797646833.7460241,
+  "honors_checked": 1797648638.4522936,
   "draft": {
     "year": 2027,
     "checked": 1797648036.9790556
