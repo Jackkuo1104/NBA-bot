@@ -22,12 +22,12 @@
     },
     "401910149": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910150": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910151": {
@@ -118,7 +118,8 @@
     "2026-12-08|27|Signed F John Ukomadu to a two-way contract. Waived G Reece Beekman.",
     "2026-12-11|3|Acquired F Michael Porter Jr., G Terance Mann and draft consideration from Brooklyn in exchange for F Trey Murphy III and G Jordan Poole.",
     "2026-12-17|7|Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.",
-    "2026-12-19|11|Signed G Blake Wesley."
+    "2026-12-19|11|Signed G Blake Wesley.",
+    "2026-12-20|11|Signed G Blake Wesley to a contract for the remainder of the season."
   ],
   "news": [
     "50151066",
@@ -715,7 +716,12 @@
     "year": 2027,
     "checked": 1797802833.6099157
   },
-  "health": {},
+  "health": {
+    "中文翻譯": {
+      "since": 1797804050.917263,
+      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
+    }
+  },
   "season": {
     "v": 3,
     "post_days": [],
