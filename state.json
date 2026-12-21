@@ -57,7 +57,7 @@
     },
     "401910156": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     },
     "401910157": {
@@ -714,10 +714,10 @@
     "2027:coaches of the month:October/November",
     "2027:players of the week:November 30 – December 6"
   ],
-  "honors_checked": 1797815738.0388505,
+  "honors_checked": 1797817834.1461937,
   "draft": {
     "year": 2027,
-    "checked": 1797814233.5980482
+    "checked": 1797817834.1462188
   },
   "health": {
     "中文翻譯": {
