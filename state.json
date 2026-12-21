@@ -41,9 +41,9 @@
       "periods": 3
     },
     "401910153": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910154": {
       "state": "in",
@@ -52,7 +52,7 @@
     },
     "401910155": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910156": {
@@ -591,7 +591,8 @@
     "50835675",
     "50839858",
     "50840353",
-    "50841347"
+    "50841347",
+    "50843767"
   ],
   "awards": [
     "2026:33:4278073:25",
