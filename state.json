@@ -42,8 +42,8 @@
     },
     "401910153": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401910154": {
       "state": "pre",
@@ -653,7 +653,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1797809731.0656378,
+  "awards_checked": 1797811531.5750275,
   "shams": [
     "50176173",
     "50239169",
