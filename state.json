@@ -46,9 +46,9 @@
       "periods": 4
     },
     "401910158": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910159": {
       "state": "pre",
@@ -102,7 +102,6 @@
     }
   },
   "days_done": [
-    "2026-12-07",
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
@@ -111,7 +110,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "tx": [
     "2026-10-16|2|Re-signed G Payton Pritchard to a veteran extension.",
