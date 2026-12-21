@@ -67,8 +67,8 @@
     },
     "401910158": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     }
   },
   "days_done": [
@@ -656,7 +656,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1797826891.842518,
+  "awards_checked": 1797828925.6937494,
   "shams": [
     "50176173",
     "50239169",
