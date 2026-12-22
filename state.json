@@ -77,8 +77,8 @@
     },
     "401910164": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910165": {
       "state": "in",
@@ -692,7 +692,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1797906323.647667,
+  "awards_checked": 1797908128.8854406,
   "shams": [
     "50176173",
     "50239169",
@@ -755,7 +755,7 @@
   "honors_checked": 1797906648.1777031,
   "draft": {
     "year": 2027,
-    "checked": 1797904229.4312766
+    "checked": 1797908128.8854644
   },
   "health": {
     "中文翻譯": {
