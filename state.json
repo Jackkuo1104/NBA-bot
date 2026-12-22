@@ -57,8 +57,8 @@
     },
     "401910160": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910161": {
       "state": "in",
@@ -67,8 +67,8 @@
     },
     "401910162": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401910163": {
       "state": "in",
@@ -755,7 +755,7 @@
   "honors_checked": 1797903038.4496183,
   "draft": {
     "year": 2027,
-    "checked": 1797900627.3923497
+    "checked": 1797904229.4312766
   },
   "health": {
     "中文翻譯": {
