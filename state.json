@@ -32,7 +32,7 @@
     },
     "401910175": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 4
     },
     "401910176": {
@@ -46,9 +46,9 @@
       "periods": 4
     },
     "401910178": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910179": {
       "state": "in",
@@ -57,8 +57,8 @@
     },
     "401910180": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910181": {
       "state": "in",
@@ -761,7 +761,7 @@
   "honors_checked": 1798080335.2393963,
   "draft": {
     "year": 2027,
-    "checked": 1798077651.93794
+    "checked": 1798081521.7702725
   },
   "health": {},
   "season": {
