@@ -17,8 +17,8 @@
     },
     "401910172": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401910173": {
       "state": "in",
@@ -32,8 +32,8 @@
     },
     "401910175": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "status": "STATUS_END_PERIOD",
+      "periods": 1
     },
     "401910176": {
       "state": "in",
@@ -48,7 +48,7 @@
     "401910178": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401910179": {
       "state": "in",
@@ -694,7 +694,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1798072246.8733788,
+  "awards_checked": 1798074326.3182333,
   "shams": [
     "50176173",
     "50239169",
