@@ -1,20 +1,5 @@
 {
   "games": {
-    "401910169": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
-    "401910170": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
-    "401910171": {
-      "state": "post",
-      "status": "STATUS_FINAL",
-      "periods": 4
-    },
     "401910172": {
       "state": "post",
       "status": "STATUS_FINAL",
@@ -634,7 +619,8 @@
     "50869599",
     "50870351",
     "50870505",
-    "50871145"
+    "50871145",
+    "50871216"
   ],
   "awards": [
     "2026:33:4278073:25",
@@ -760,7 +746,7 @@
     "2027:players of the week:November 30 – December 6",
     "2027:players of the week:December 14–20"
   ],
-  "honors_checked": 1798086332.719837,
+  "honors_checked": 1798088445.5806837,
   "draft": {
     "year": 2027,
     "checked": 1798085126.2557294
