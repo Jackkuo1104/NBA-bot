@@ -2,7 +2,7 @@
   "games": {
     "401909097": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401909098": {
@@ -751,7 +751,7 @@
       "text": "4 年 2.2 億美元",
       "how": [],
       "terms": [],
-      "t": 1798225525.7611427
+      "t": 1798225838.1013634
     }
   },
   "allstar": [
