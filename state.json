@@ -7,7 +7,7 @@
     },
     "401909098": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401909099": {
@@ -690,7 +690,8 @@
     "50862295",
     "50872471",
     "50874352",
-    "50874652"
+    "50874652",
+    "50879867"
   ],
   "honors": [
     "2027:players of the week:October 20–25",
@@ -751,7 +752,14 @@
       "text": "4 年 2.2 億美元",
       "how": [],
       "terms": [],
-      "t": 1798234524.0128367
+      "t": 1798234712.427964
+    },
+    "gary trent jr": {
+      "how": [
+        "老將底薪"
+      ],
+      "terms": [],
+      "t": 1798234712.4299796
     }
   },
   "allstar": [
@@ -782,6 +790,7 @@
     "trade|aaron gordon": 1797478833.10208,
     "trade|kris dunn": 1797478833.10208,
     "trade|derrick jones jr": 1797478833.10208,
-    "trade|rui hachimura": 1797478833.10208
+    "trade|rui hachimura": 1797478833.10208,
+    "waive|gary trent jr": 1798234712.430109
   }
 }
