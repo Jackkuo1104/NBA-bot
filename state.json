@@ -7,7 +7,7 @@
     },
     "401909098": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401909099": {
@@ -751,7 +751,7 @@
       "text": "4 年 2.2 億美元",
       "how": [],
       "terms": [],
-      "t": 1798232444.6421423
+      "t": 1798232722.7812247
     }
   },
   "allstar": [
