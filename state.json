@@ -27,8 +27,8 @@
     },
     "401910187": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401910188": {
       "state": "pre",
@@ -747,7 +747,7 @@
     "2027:players of the week:November 30 – December 6",
     "2027:players of the week:December 14–20"
   ],
-  "honors_checked": 1798310431.3602257,
+  "honors_checked": 1798312540.6362412,
   "draft": {
     "year": 2027,
     "checked": 1798310125.511839
@@ -792,14 +792,14 @@
       "text": "4 年 2.2 億美元",
       "how": [],
       "terms": [],
-      "t": 1798312230.536732
+      "t": 1798312539.294895
     },
     "gary trent jr": {
       "how": [
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798312230.536732
+      "t": 1798312539.294895
     }
   },
   "allstar": [
