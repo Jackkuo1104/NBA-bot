@@ -22,8 +22,8 @@
     },
     "401909101": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     }
   },
   "days_done": [
@@ -710,7 +710,7 @@
   "honors_checked": 1798258836.9574606,
   "draft": {
     "year": 2027,
-    "checked": 1798256731.4640076
+    "checked": 1798260333.5019414
   },
   "health": {},
   "season": {
@@ -752,14 +752,14 @@
       "text": "4 年 2.2 億美元",
       "how": [],
       "terms": [],
-      "t": 1798260033.1290822
+      "t": 1798260333.5004487
     },
     "gary trent jr": {
       "how": [
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798260033.1290822
+      "t": 1798260333.5004487
     }
   },
   "allstar": [
