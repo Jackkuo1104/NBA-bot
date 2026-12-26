@@ -37,8 +37,8 @@
     },
     "401910189": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "status": "STATUS_END_PERIOD",
+      "periods": 1
     },
     "401910190": {
       "state": "pre",
@@ -792,14 +792,14 @@
       "text": "4 年 2.2 億美元",
       "how": [],
       "terms": [],
-      "t": 1798324695.8448806
+      "t": 1798324826.9022276
     },
     "gary trent jr": {
       "how": [
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798324695.8448806
+      "t": 1798324826.9022276
     }
   },
   "allstar": [
