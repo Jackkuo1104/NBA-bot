@@ -46,18 +46,18 @@
       "periods": 4
     },
     "401910191": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910192": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910193": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910194": {
@@ -799,7 +799,7 @@
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798338326.918654
+      "t": 1798338642.2692168
     }
   },
   "allstar": [
