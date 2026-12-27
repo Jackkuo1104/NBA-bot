@@ -36,9 +36,9 @@
       "periods": 4
     },
     "401910189": {
-      "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "state": "post",
+      "status": "STATUS_FINAL",
+      "periods": 4
     },
     "401910190": {
       "state": "in",
@@ -799,7 +799,7 @@
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798331442.1646354
+      "t": 1798331731.8156605
     }
   },
   "allstar": [
