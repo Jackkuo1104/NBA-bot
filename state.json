@@ -52,12 +52,12 @@
     },
     "401910192": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     },
     "401910193": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     },
     "401910194": {
@@ -680,7 +680,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1798333835.5422733,
+  "awards_checked": 1798335929.1642458,
   "shams": [
     "50176173",
     "50239169",
@@ -799,7 +799,7 @@
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798335634.8624957
+      "t": 1798335928.7576168
     }
   },
   "allstar": [
