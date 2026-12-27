@@ -63,7 +63,7 @@
     "401910194": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     }
   },
   "days_done": [
@@ -799,7 +799,7 @@
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798344325.6978261
+      "t": 1798344627.4359796
     }
   },
   "allstar": [
