@@ -47,7 +47,7 @@
     },
     "401910191": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910192": {
@@ -747,7 +747,7 @@
     "2027:players of the week:November 30 – December 6",
     "2027:players of the week:December 14–20"
   ],
-  "honors_checked": 1798334729.137071,
+  "honors_checked": 1798336852.2039065,
   "draft": {
     "year": 2027,
     "checked": 1798336237.0450544
@@ -799,7 +799,7 @@
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798336523.3797317
+      "t": 1798336850.8195944
     }
   },
   "allstar": [
