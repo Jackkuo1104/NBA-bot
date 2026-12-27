@@ -47,7 +47,7 @@
     },
     "401910191": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 2
     },
     "401910192": {
@@ -799,7 +799,7 @@
         "老將底薪"
       ],
       "terms": [],
-      "t": 1798334727.7456074
+      "t": 1798335039.4922194
     }
   },
   "allstar": [
