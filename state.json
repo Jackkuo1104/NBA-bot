@@ -746,7 +746,8 @@
     "50872471",
     "50874352",
     "50874652",
-    "50879867"
+    "50879867",
+    "50902680"
   ],
   "honors": [
     "2027:players of the week:October 20–25",
@@ -762,12 +763,17 @@
     "2027:players of the week:November 30 – December 6",
     "2027:players of the week:December 14–20"
   ],
-  "honors_checked": 1798485032.9840007,
+  "honors_checked": 1798487141.2285092,
   "draft": {
     "year": 2027,
     "checked": 1798484127.4777806
   },
-  "health": {},
+  "health": {
+    "中文翻譯": {
+      "since": 1798487141.2285364,
+      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
+    }
+  },
   "season": {
     "v": 3,
     "post_days": [],
@@ -846,6 +852,7 @@
     "trade|kris dunn": 1797478833.10208,
     "trade|derrick jones jr": 1797478833.10208,
     "trade|rui hachimura": 1797478833.10208,
-    "waive|gary trent jr": 1798234712.430109
+    "waive|gary trent jr": 1798234712.430109,
+    "waive|demar derozan": 1798487139.2433376
   }
 }
