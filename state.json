@@ -72,8 +72,8 @@
     },
     "401910201": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 3
+      "status": "STATUS_END_PERIOD",
+      "periods": 4
     },
     "401910202": {
       "state": "post",
@@ -82,8 +82,8 @@
     },
     "401910203": {
       "state": "in",
-      "status": "STATUS_HALFTIME",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910204": {
       "state": "in",
