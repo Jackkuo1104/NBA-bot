@@ -67,8 +67,8 @@
     },
     "401910208": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     },
     "401910209": {
       "state": "in",
@@ -133,7 +133,6 @@
     "2026-12-20|11|Signed G Blake Wesley to a rest-of-season contract."
   ],
   "news": [
-    "50199062",
     "50199096",
     "50199345",
     "50199797",
@@ -632,7 +631,8 @@
     "50898420",
     "50898632",
     "50898970",
-    "50905088"
+    "50905088",
+    "50902680"
   ],
   "awards": [
     "2026:33:4278073:25",
