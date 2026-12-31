@@ -72,8 +72,8 @@
     },
     "401910225": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     }
   },
   "days_done": [
@@ -764,7 +764,7 @@
   "honors_checked": 1798690838.543238,
   "draft": {
     "year": 2027,
-    "checked": 1798688737.1449485
+    "checked": 1798692627.1379223
   },
   "health": {
     "中文翻譯": {
