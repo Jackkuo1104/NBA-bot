@@ -62,13 +62,13 @@
     },
     "401910223": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 1
     },
     "401910224": {
       "state": "in",
       "status": "STATUS_IN_PROGRESS",
-      "periods": 0
+      "periods": 1
     },
     "401910225": {
       "state": "pre",
@@ -761,10 +761,10 @@
     "2027:players of the week:December 14–20",
     "2027:players of the week:December 21–27"
   ],
-  "honors_checked": 1798683035.0056033,
+  "honors_checked": 1798685132.0863752,
   "draft": {
     "year": 2027,
-    "checked": 1798681237.7316692
+    "checked": 1798685132.0863998
   },
   "health": {
     "中文翻譯": {
