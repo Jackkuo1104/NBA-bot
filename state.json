@@ -66,8 +66,8 @@
       "periods": 4
     },
     "401910233": {
-      "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "state": "post",
+      "status": "STATUS_FINAL",
       "periods": 4
     },
     "401910234": {
@@ -125,7 +125,9 @@
     "2026-12-17|7|Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.",
     "2026-12-19|11|Signed G Blake Wesley.",
     "2026-12-20|11|Signed G Blake Wesley to a contract for the remainder of the season.",
-    "2026-12-20|11|Signed G Blake Wesley to a rest-of-season contract."
+    "2026-12-20|11|Signed G Blake Wesley to a rest-of-season contract.",
+    "2026-12-31|9|Acquired C Anthony Davis from Washington in exchange for Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick.",
+    "2026-12-31|27|Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis."
   ],
   "news": [
     "50234172",
@@ -766,12 +768,7 @@
     "year": 2027,
     "checked": 1798772123.536134
   },
-  "health": {
-    "中文翻譯": {
-      "since": 1798487141.2285364,
-      "error": "Google 翻譯的請求全部失敗，訊息會先顯示英文"
-    }
-  },
+  "health": {},
   "season": {
     "v": 3,
     "post_days": [],
