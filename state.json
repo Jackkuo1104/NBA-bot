@@ -135,7 +135,6 @@
     "2026-12-31|27|Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis."
   ],
   "news": [
-    "50238836",
     "50241679",
     "50244547",
     "50244737",
@@ -634,7 +633,8 @@
     "50941790",
     "50942409",
     "50942653",
-    "50942817"
+    "50942817",
+    "50943121"
   ],
   "awards": [
     "2026:33:4278073:25",
@@ -768,7 +768,7 @@
     "2027:players of the week:December 14–20",
     "2027:players of the week:December 21–27"
   ],
-  "honors_checked": 1798867533.4329956,
+  "honors_checked": 1798869648.0723097,
   "draft": {
     "year": 2027,
     "checked": 1798866330.0670903
@@ -837,7 +837,7 @@
     "2026:Shooting Stars",
     "2026:Slam Dunk Contest"
   ],
-  "allstar_checked": 1798867533.4712868,
+  "allstar_checked": 1798869648.2863793,
   "live_games": 0,
   "shams_tx": {
     "trade|anthony davis": 1796731543.0167978,
