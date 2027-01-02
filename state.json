@@ -52,12 +52,12 @@
     },
     "401910236": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 2
+      "status": "STATUS_END_PERIOD",
+      "periods": 3
     },
     "401910237": {
       "state": "in",
-      "status": "STATUS_END_PERIOD",
+      "status": "STATUS_IN_PROGRESS",
       "periods": 3
     },
     "401910238": {
@@ -130,7 +130,6 @@
     "2026-12-31|27|Acquired Fs Draymond Green and Kristaps Porzingis, G Moses Moody and a 2032 first-round draft pick from Golden State Warriors for C Anthony Davis."
   ],
   "news": [
-    "50235276",
     "50235327",
     "50235880",
     "50238836",
@@ -629,7 +628,8 @@
     "50940501",
     "50940715",
     "50940995",
-    "50941790"
+    "50941790",
+    "50942409"
   ],
   "awards": [
     "2026:33:4278073:25",
