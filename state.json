@@ -72,8 +72,8 @@
     },
     "401910240": {
       "state": "in",
-      "status": "STATUS_IN_PROGRESS",
-      "periods": 1
+      "status": "STATUS_HALFTIME",
+      "periods": 2
     }
   },
   "days_done": [
@@ -692,7 +692,7 @@
     "2027:378:5104157:24",
     "2027:377:4065648:2"
   ],
-  "awards_checked": 1798859432.287865,
+  "awards_checked": 1798861531.877893,
   "shams": [
     "50176173",
     "50239169",
@@ -763,7 +763,7 @@
     "2027:players of the week:December 14–20",
     "2027:players of the week:December 21–27"
   ],
-  "honors_checked": 1798859433.5016062,
+  "honors_checked": 1798861533.2428389,
   "draft": {
     "year": 2027,
     "checked": 1798859123.937307
@@ -832,7 +832,7 @@
     "2026:Shooting Stars",
     "2026:Slam Dunk Contest"
   ],
-  "allstar_checked": 1798859433.6896014,
+  "allstar_checked": 1798861533.4472904,
   "live_games": 0,
   "shams_tx": {
     "trade|dejounte murray": 1796274326.4667873,
